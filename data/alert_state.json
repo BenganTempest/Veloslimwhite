@@ -1,23 +1,30 @@
 {
   "alerted": [
+    "ANET",
     "APP",
     "BE",
     "BTS-B.ST",
     "CHTR",
+    "CIEN",
+    "CINPHA.ST",
     "COHR",
     "CSGP",
     "ELON.ST",
+    "FLAT-B.ST",
     "GNRC",
     "GOMX.ST",
     "GRANGX.ST",
-    "IDXX",
     "MPWR",
     "MRNA",
+    "NCLH",
+    "NRG",
     "OKTA",
+    "P",
     "PCELL.ST",
-    "PNR",
     "PREV-B.ST",
+    "PWR",
     "QLIRO.ST",
+    "RKLB",
     "YUBICO.ST"
   ]
 }
