@@ -1,5 +1,6 @@
 {
   "alerted": [
+    "AMD",
     "ANET",
     "APP",
     "BE",
@@ -8,8 +9,10 @@
     "CIEN",
     "CINPHA.ST",
     "COHR",
+    "CRWV",
     "CSGP",
     "ELON.ST",
+    "FIX",
     "FLAT-B.ST",
     "GNRC",
     "GOMX.ST",
@@ -20,6 +23,7 @@
     "NRG",
     "OKTA",
     "P",
+    "PANW",
     "PCELL.ST",
     "PREV-B.ST",
     "PWR",
