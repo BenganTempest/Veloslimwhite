@@ -274,7 +274,6 @@ DIOS.ST,DiÃ¶s Fastigheter AB (publ),Real Estate,OMX Stockholm
 DIS,Walt Disney Company (The),Communication Services,S&P 500
 DLR,Digital Realty,Real Estate,S&P 500
 DLTR,Dollar Tree,Consumer Staples,S&P 500
-DMXSE-SDB.ST,District Metals Corp.,Basic Materials,OMX Stockholm
 DNBO.ST,DNB Bank ASA,Unknown,OMX Stockholm
 DOC,Healthpeak Properties,Real Estate,S&P 500
 DOM.ST,Dometic Group AB (publ),Consumer Cyclical,OMX Stockholm
@@ -547,6 +546,7 @@ LAGR-B.ST,Lagercrantz Group AB (publ),Industrials,OMX Stockholm
 LATO-B.ST,Investment AB Latour (publ),Industrials,OMX Stockholm
 LDOS,Leidos,Industrials,S&P 500
 LEA.ST,Lea Bank AB (publ),Financial Services,OMX Stockholm
+LEMSE.ST,Leading Edge Materials Corp.,Basic Materials,OMX Stockholm
 LEN,Lennar,Consumer Discretionary,S&P 500
 LH,Labcorp,Health Care,S&P 500
 LHX,L3Harris,Industrials,S&P 500
@@ -648,7 +648,7 @@ NEE,NextEra Energy,Utilities,S&P 500
 NELLY.ST,Nelly Group AB (publ),Consumer Cyclical,OMX Stockholm
 NEM,Newmont,Materials,S&P 500
 NEOBO.ST,Neobo Fastigheter AB (publ),Real Estate,OMX Stockholm
-NETEL.ST,NETELINFRA Holding AB (publ),Unknown,OMX Stockholm
+NETEL.ST,NETELINFRA Holding AB (publ),Industrials,OMX Stockholm
 NETI-B.ST,Net Insight AB (publ),Technology,OMX Stockholm
 NEWA-B.ST,New Wave Group AB (publ),Consumer Cyclical,OMX Stockholm
 NFLX,Netflix,Communication Services,Nasdaq-100+S&P 500
@@ -854,7 +854,6 @@ SOLV,Solventum,Health Care,S&P 500
 SPCX,SpaceX,Telecommunications,Nasdaq-100
 SPG,Simon Property Group,Real Estate,S&P 500
 SPGI,S&P Global,Financials,S&P 500
-SPRINT.ST,Sprint Bioscience AB (publ),Healthcare,OMX Stockholm
 SRE,Sempra,Utilities,S&P 500
 SSAB-A.ST,SSAB AB (publ),Basic Materials,OMX Stockholm
 SSAB-B.ST,SSAB AB (publ),Basic Materials,OMX Stockholm
@@ -985,6 +984,7 @@ W5.ST,W5 Solutions AB (publ),Industrials,OMX Stockholm
 WAB,Wabtec,Industrials,S&P 500
 WALL-B.ST,Wallenstam AB (publ),Real Estate,OMX Stockholm
 WAT,Waters Corporation,Health Care,S&P 500
+WAYS.ST,Waystream Holding AB (publ),Technology,OMX Stockholm
 WDAY,"Workday, Inc.",Information Technology,Nasdaq-100+S&P 500
 WDC,Western Digital,Information Technology,Nasdaq-100+S&P 500
 WEC,WEC Energy Group,Utilities,S&P 500
