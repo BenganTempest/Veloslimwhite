@@ -1,17 +1,11 @@
 {
   "alerted": [
     "AKAM",
-    "AMD",
     "ANET",
-    "APP",
-    "BE",
     "CHTR",
-    "CIEN",
     "CINPHA.ST",
     "COHR",
-    "CRWV",
     "ELON.ST",
-    "FIX",
     "FLAT-B.ST",
     "GNRC",
     "GOMX.ST",
@@ -27,7 +21,6 @@
     "PREV-B.ST",
     "PWR",
     "QLIRO.ST",
-    "RKLB",
     "YUBICO.ST"
   ]
 }

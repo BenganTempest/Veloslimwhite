@@ -25,7 +25,6 @@ ADVE.ST,Advenica AB (publ),Technology,OMX Stockholm
 AEC.ST,Africa Energy Corp.,Energy,OMX Stockholm
 AEE,Ameren,Utilities,S&P 500
 AEP,American Electric Power,Utilities,Nasdaq-100+S&P 500
-AES,AES Corporation,Utilities,S&P 500
 AFL,Aflac,Financials,S&P 500
 AFRY.ST,AFRY AB (publ),Industrials,OMX Stockholm
 AGROUP.ST,Arlandastad Group AB (publ),Real Estate,OMX Stockholm
@@ -274,7 +273,8 @@ DIOS.ST,DiÃ¶s Fastigheter AB (publ),Real Estate,OMX Stockholm
 DIS,Walt Disney Company (The),Communication Services,S&P 500
 DLR,Digital Realty,Real Estate,S&P 500
 DLTR,Dollar Tree,Consumer Staples,S&P 500
-DNBO.ST,DNB Bank ASA,Unknown,OMX Stockholm
+DMXSE-SDB.ST,District Metals Corp.,Basic Materials,OMX Stockholm
+DNBO.ST,DNB Bank ASA,Financial Services,OMX Stockholm
 DOC,Healthpeak Properties,Real Estate,S&P 500
 DOM.ST,Dometic Group AB (publ),Consumer Cyclical,OMX Stockholm
 DONE.ST,Done.ai Group AB (publ),Technology,OMX Stockholm
@@ -479,7 +479,6 @@ IDXX,Idexx Laboratories,Health Care,Nasdaq-100+S&P 500
 IEX,IDEX Corporation,Industrials,S&P 500
 IFF,International Flavors & Fragrances,Materials,S&P 500
 ILMN,"Illumina, Inc.",Health Care,S&P 500
-IMPC.ST,Impact Coatings AB (publ),Industrials,OMX Stockholm
 INCY,Incyte,Health Care,S&P 500
 INDT.ST,Indutrade AB (publ),Industrials,OMX Stockholm
 INDU-A.ST,AB IndustrivÃ¤rden (publ),Financial Services,OMX Stockholm
@@ -522,7 +521,7 @@ KAPIAB.ST,KallebÃ¤ck Property Invest AB (publ),Real Estate,OMX Stockholm
 KAR.ST,Karnov Group AB (publ),Industrials,OMX Stockholm
 KARNEL-B.ST,Karnell Group AB (publ),Industrials,OMX Stockholm
 KBC.ST,KB Components AB (publ),Basic Materials,OMX Stockholm
-KCCO.ST,Klaveness Combination Carriers ASA,Unknown,OMX Stockholm
+KCCO.ST,Klaveness Combination Carriers ASA,Industrials,OMX Stockholm
 KDP,Keurig Dr Pepper,Consumer Staples,Nasdaq-100+S&P 500
 KEOC.ST,Keo Capital AB (publ),Technology,OMX Stockholm
 KEY,KeyCorp,Financials,S&P 500
@@ -589,7 +588,7 @@ MCO,Moody's Corporation,Financials,S&P 500
 MCOV-B.ST,Medicover AB (publ),Healthcare,OMX Stockholm
 MDLZ,Mondelez International,Consumer Staples,Nasdaq-100+S&P 500
 MDT,Medtronic,Health Care,S&P 500
-MEDIO.ST,Medistim ASA,Unknown,OMX Stockholm
+MEDIO.ST,Medistim ASA,Healthcare,OMX Stockholm
 MEDS.ST,Meds Apotek AB (publ),Consumer Cyclical,OMX Stockholm
 MEKO.ST,Meko AB (publ),Consumer Cyclical,OMX Stockholm
 MELI,Mercado Libre,Consumer Discretionary,Nasdaq-100
@@ -608,7 +607,7 @@ MNST,Monster Beverage,Consumer Staples,Nasdaq-100+S&P 500
 MNTC.ST,Mentice AB (publ),Healthcare,OMX Stockholm
 MO,Altria,Consumer Staples,S&P 500
 MOB.ST,Moberg Pharma AB (publ),Healthcare,OMX Stockholm
-MORROW.ST,Morrow Bank AB,Financial Services,OMX Stockholm
+MORROW.ST,Morrow Bank AB (publ),Financial Services,OMX Stockholm
 MOS,Mosaic Company (The),Materials,S&P 500
 MPC,Marathon Petroleum,Energy,S&P 500
 MPWR,Monolithic Power Systems,Information Technology,Nasdaq-100+S&P 500
@@ -648,7 +647,7 @@ NEE,NextEra Energy,Utilities,S&P 500
 NELLY.ST,Nelly Group AB (publ),Consumer Cyclical,OMX Stockholm
 NEM,Newmont,Materials,S&P 500
 NEOBO.ST,Neobo Fastigheter AB (publ),Real Estate,OMX Stockholm
-NETEL.ST,NETELINFRA Holding AB (publ),Industrials,OMX Stockholm
+NETEL.ST,Netel Holding AB (publ),Industrials,OMX Stockholm
 NETI-B.ST,Net Insight AB (publ),Technology,OMX Stockholm
 NEWA-B.ST,New Wave Group AB (publ),Consumer Cyclical,OMX Stockholm
 NFLX,Netflix,Communication Services,Nasdaq-100+S&P 500
@@ -768,6 +767,7 @@ REJL-B.ST,Rejlers AB (publ),Industrials,OMX Stockholm
 RF,Regions Financial Corporation,Financials,S&P 500
 RJF,Raymond James Financial,Financials,S&P 500
 RKLB,Rocket Lab,Industrials,Nasdaq-100
+RKT,Rocket Companies,Financials,S&P 500
 RL,Ralph Lauren Corporation,Consumer Discretionary,S&P 500
 RMD,ResMed,Health Care,S&P 500
 ROK,Rockwell Automation,Industrials,S&P 500
@@ -780,7 +780,7 @@ RSG,Republic Services,Industrials,S&P 500
 RTX,RTX Corporation,Industrials,S&P 500
 RUG.ST,RugVista Group AB (publ),Consumer Cyclical,OMX Stockholm
 RUSTA.ST,Rusta AB (publ),Consumer Cyclical,OMX Stockholm
-RVRC.ST,RVRC Holding AB (publ),Consumer Cyclical,OMX Stockholm
+RVRC.ST,RVRC Group AB,Consumer Cyclical,OMX Stockholm
 RVTY,Revvity,Health Care,S&P 500
 SAAB-B.ST,Saab AB (publ),Industrials,OMX Stockholm
 SAFETY-B.ST,MySafety Group AB (publ),Technology,OMX Stockholm
@@ -841,6 +841,7 @@ SLEEP.ST,Sleep Cycle AB (publ),Technology,OMX Stockholm
 SLP-B.ST,Swedish Logistic Property AB (publ),Real Estate,OMX Stockholm
 SMCI,Supermicro,Information Technology,S&P 500
 SMCRT.ST,SmartCraft Group AB (publ),Technology,OMX Stockholm
+SN,SharkNinja,Consumer Discretionary,S&P 500
 SNA,Snap-on,Industrials,S&P 500
 SNDK,Sandisk,Information Technology,Nasdaq-100+S&P 500
 SNM-SDB.ST,ShaMaran Petroleum Ltd.,Energy,OMX Stockholm
@@ -893,7 +894,6 @@ TAGM-B.ST,TagMaster AB (publ),Technology,OMX Stockholm
 TANGEN-B.ST,TÃ¥ngen Industrikapital AB (publ),Industrials,OMX Stockholm
 TDG,TransDigm Group,Industrials,S&P 500
 TDY,Teledyne Technologies,Information Technology,S&P 500
-TECH,Bio-Techne,Health Care,S&P 500
 TEL,TE Connectivity,Information Technology,S&P 500
 TEL2-A.ST,Tele2 AB (publ),Communication Services,OMX Stockholm
 TEL2-B.ST,Tele2 AB (publ),Communication Services,OMX Stockholm
