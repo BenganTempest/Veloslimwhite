@@ -29,3 +29,4 @@ date,ticker,name,score,prev_score,close,model_version
 2026-12-10,AXON,Axon Enterprise,86.0,84.9,409.8999938964844,2.0
 2026-12-11,NOBI.ST,Nobia AB (publ),85.9,84.6,13.434000015258789,2.0
 2026-12-11,BIIB,Biogen,85.6,84.9,301.4100036621094,2.0
+2026-12-12,COHR,Coherent Corp.,86.5,73.4,255.8300018310547,2.0
