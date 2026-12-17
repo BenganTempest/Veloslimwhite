@@ -35,3 +35,4 @@ date,ticker,name,score,prev_score,close,model_version
 2026-12-15,CLAV.ST,Clavister Holding AB (publ.),85.3,84.4,6.784999847412109,2.0
 2026-12-15,MU,Micron Technology,85.1,76.5,756.8099975585938,2.0
 2026-12-16,RKT,Rocket Companies,85.1,84.7,,2.0
+2026-12-17,BTS-B.ST,BTS Group AB (publ),85.4,84.2,,2.0
