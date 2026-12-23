@@ -90,7 +90,6 @@ ASSA-B.ST,ASSA ABLOY AB (publ),Industrials,OMX Stockholm
 ATCO-A.ST,Atlas Copco AB (publ),Industrials,OMX Stockholm
 ATCO-B.ST,Atlas Copco AB (publ),Industrials,OMX Stockholm
 ATIC.ST,Actic Group AB (publ),Consumer Cyclical,OMX Stockholm
-ATIN.ST,Athanase Innovation AB,Financial Services,OMX Stockholm
 ATO,Atmos Energy,Utilities,S&P 500
 ATRLJ-B.ST,Atrium Ljungberg AB (publ),Real Estate,OMX Stockholm
 ATT.ST,Attendo AB (publ),Healthcare,OMX Stockholm
@@ -479,7 +478,7 @@ IEX,IDEX Corporation,Industrials,S&P 500
 IFF,International Flavors & Fragrances,Materials,S&P 500
 ILMN,"Illumina, Inc.",Health Care,S&P 500
 INCY,Incyte,Health Care,S&P 500
-INDEXO.ST,IPAS Indexo AS,Unknown,OMX Stockholm
+INDEXO.ST,IPAS Indexo AS,Financial Services,OMX Stockholm
 INDT.ST,Indutrade AB (publ),Industrials,OMX Stockholm
 INDU-A.ST,AB IndustrivÃ¤rden (publ),Financial Services,OMX Stockholm
 INDU-C.ST,AB IndustrivÃ¤rden (publ),Financial Services,OMX Stockholm
@@ -1008,6 +1007,7 @@ WYNN,Wynn Resorts,Consumer Discretionary,S&P 500
 XANO-B.ST,XANO Industri AB (publ),Industrials,OMX Stockholm
 XEL,Xcel Energy,Utilities,Nasdaq-100+S&P 500
 XOM,ExxonMobil,Energy,S&P 500
+XSPRAY.ST,Xspray Pharma AB (publ),Healthcare,OMX Stockholm
 XVIVO.ST,Xvivo Perfusion AB (publ),Healthcare,OMX Stockholm
 XYL,Xylem Inc.,Industrials,S&P 500
 XYZ,"Block, Inc.",Financials,S&P 500

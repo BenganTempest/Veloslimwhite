@@ -1,5 +1,6 @@
 {
   "alerted": [
+    "ABSO.ST",
     "AKAM",
     "ALAB",
     "APP",
@@ -14,7 +15,6 @@
     "COHR",
     "CRWV",
     "CSGP",
-    "ELON.ST",
     "FLAT-B.ST",
     "FLEX",
     "GNRC",
@@ -25,12 +25,12 @@
     "MRVL",
     "MU",
     "NCLH",
+    "NELLY.ST",
     "NOBI.ST",
     "NRG",
     "OKTA",
     "P",
     "PANW",
-    "PCELL.ST",
     "PREV-B.ST",
     "RKLB",
     "RKT",
