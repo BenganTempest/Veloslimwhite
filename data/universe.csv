@@ -73,7 +73,6 @@ APP,AppLovin,Communication Services,Nasdaq-100+S&P 500
 APTV,Aptiv,Consumer Discretionary,S&P 500
 AQ.ST,AQ Group AB (publ),Industrials,OMX Stockholm
 ARCT.ST,Arctic Minerals AB (publ),Basic Materials,OMX Stockholm
-ARE,Alexandria Real Estate Equities,Real Estate,S&P 500
 ARENIT-SDB.ST,Arenit Industrie SE,Industrials,OMX Stockholm
 ARES,Ares Management,Financials,S&P 500
 ARFA.ST,Arctic Falls AB (publ),Consumer Cyclical,OMX Stockholm
@@ -558,6 +557,7 @@ LITE,Lumentum,Information Technology,Nasdaq-100+S&P 500
 LLY,Lilly (Eli),Health Care,S&P 500
 LMGAB.ST,Linjemontage i GrÃ¤storp Aktiebolag (publ),Industrials,OMX Stockholm
 LMT,Lockheed Martin,Industrials,S&P 500
+LNG,Cheniere Energy,Energy,S&P 500
 LNT,Alliant Energy,Utilities,S&P 500
 LOGI-B.ST,Logistea AB (publ),Real Estate,OMX Stockholm
 LOOMIS.ST,Loomis AB (publ),Industrials,OMX Stockholm
@@ -608,7 +608,6 @@ MNTC.ST,Mentice AB (publ),Healthcare,OMX Stockholm
 MO,Altria,Consumer Staples,S&P 500
 MOB.ST,Moberg Pharma AB (publ),Healthcare,OMX Stockholm
 MORROW.ST,Morrow Bank AB (publ),Financial Services,OMX Stockholm
-MOS,Mosaic Company (The),Materials,S&P 500
 MPC,Marathon Petroleum,Energy,S&P 500
 MPWR,Monolithic Power Systems,Information Technology,Nasdaq-100+S&P 500
 MRK,Merck & Co.,Health Care,S&P 500
@@ -770,6 +769,7 @@ RKLB,Rocket Lab,Industrials,Nasdaq-100
 RKT,Rocket Companies,Financials,S&P 500
 RL,Ralph Lauren Corporation,Consumer Discretionary,S&P 500
 RMD,ResMed,Health Care,S&P 500
+ROIV,Roivant Sciences,Health Care,S&P 500
 ROK,Rockwell Automation,Industrials,S&P 500
 ROKO-B.ST,RÃ¶ko AB (publ),Financial Services,OMX Stockholm
 ROL,"Rollins, Inc.",Industrials,S&P 500
