@@ -1,6 +1,7 @@
 {
   "alerted": [
     "ABSO.ST",
+    "ADVE.ST",
     "AKAM",
     "APP",
     "ARM",
@@ -10,6 +11,7 @@
     "BTS-B.ST",
     "CHTR",
     "CLAV.ST",
+    "COHR",
     "CRWV",
     "CSGP",
     "FLAT-B.ST",
@@ -22,7 +24,6 @@
     "MVIR.ST",
     "NCLH",
     "NELLY.ST",
-    "NOBI.ST",
     "NRG",
     "OKTA",
     "P",
