@@ -55,3 +55,4 @@ date,universe_size,priced,missing,missing_pct,illiquid_excluded,scored,model_tra
 2026-12-24,1018,1007,11,1.08,187,820,True,2.0,0
 2026-12-25,1018,1009,9,0.88,183,825,True,2.0,0
 2026-12-26,1018,1009,9,0.88,183,825,True,2.0,0
+2026-12-29,1018,1009,9,0.88,183,826,True,2.0,1
