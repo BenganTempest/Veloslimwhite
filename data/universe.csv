@@ -271,7 +271,6 @@ DIOS.ST,DiÃ¶s Fastigheter AB (publ),Real Estate,OMX Stockholm
 DIS,Walt Disney Company (The),Communication Services,S&P 500
 DLR,Digital Realty,Real Estate,S&P 500
 DLTR,Dollar Tree,Consumer Staples,S&P 500
-DMXSE-SDB.ST,District Metals Corp.,Basic Materials,OMX Stockholm
 DNBO.ST,DNB Bank ASA,Financial Services,OMX Stockholm
 DOC,Healthpeak Properties,Real Estate,S&P 500
 DOM.ST,Dometic Group AB (publ),Consumer Cyclical,OMX Stockholm
@@ -387,6 +386,7 @@ FOXA,Fox Corporation (Class A),Communication Services,S&P 500
 FPAR-A.ST,FastPartner AB (publ),Real Estate,OMX Stockholm
 FPAR-D.ST,FastPartner AB (publ),Real Estate,OMX Stockholm
 FRACTL.ST,Fractal Gaming Group AB (publ),Technology,OMX Stockholm
+FREEM.ST,Freemelt Holding AB (publ),Industrials,OMX Stockholm
 FREJA.ST,Freja eID Group AB (publ),Technology,OMX Stockholm
 FRT,Federal Realty Investment Trust,Real Estate,S&P 500
 FSLR,First Solar,Information Technology,S&P 500
@@ -514,6 +514,7 @@ JM.ST,JM AB (publ),Consumer Cyclical,OMX Stockholm
 JNJ,Johnson & Johnson,Health Care,S&P 500
 JOMA.ST,John Mattson FastighetsfÃ¶retagen AB (publ),Real Estate,OMX Stockholm
 JPM,JPMorgan Chase,Financials,S&P 500
+K2A-B.ST,K2A Knaust & Andersson Fastigheter AB (publ),Real Estate,OMX Stockholm
 KABE-B.ST,KABE Group AB (publ.),Consumer Cyclical,OMX Stockholm
 KAMBI.ST,Kambi Group plc,Consumer Cyclical,OMX Stockholm
 KAPIAB.ST,KallebÃ¤ck Property Invest AB (publ),Real Estate,OMX Stockholm
@@ -1001,7 +1002,6 @@ WSG.ST,WS WeSports Group AB (publ),Consumer Cyclical,OMX Stockholm
 WSM,"Williams-Sonoma, Inc.",Consumer Discretionary,S&P 500
 WST,West Pharmaceutical Services,Health Care,S&P 500
 WTW,Willis Towers Watson,Financials,S&P 500
-WTW-A.ST,Wall to Wall Group AB (publ),Industrials,OMX Stockholm
 WY,Weyerhaeuser,Real Estate,S&P 500
 WYNN,Wynn Resorts,Consumer Discretionary,S&P 500
 XANO-B.ST,XANO Industri AB (publ),Industrials,OMX Stockholm
