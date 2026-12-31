@@ -5,7 +5,6 @@
     "AKAM",
     "APP",
     "AXON",
-    "BE",
     "BIIB",
     "BTS-B.ST",
     "CHTR",
@@ -13,12 +12,12 @@
     "CRWV",
     "DOM.ST",
     "ENEA.ST",
+    "FFIV",
     "FLAT-B.ST",
     "FTNT",
     "GNRC",
     "GRANGX.ST",
     "JBL",
-    "MPWR",
     "MVIR.ST",
     "NELLY.ST",
     "NRG",
@@ -30,10 +29,8 @@
     "RKT",
     "SKOLON.ST",
     "SKYD",
-    "SMCI",
     "VOLO.ST",
     "W5.ST",
-    "WDC",
     "YUBICO.ST"
   ]
 }
